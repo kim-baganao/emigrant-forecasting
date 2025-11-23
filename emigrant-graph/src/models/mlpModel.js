@@ -16,7 +16,7 @@ export function buildMLPModel(lookback = 9, features = 2) {
 
   const inputSize = lookback * features;
 
-  // First Dense layer
+  // First Dense layer/////
   model.add(tf.layers.dense({
     units: 56,
     activation: 'tanh',
